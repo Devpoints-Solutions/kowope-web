@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  --background: 226 47% 7%;
+  --foreground: 210 40% 98%;
+  --card: 222 41% 12%;
+  --card-border: 217 39% 20%;
+  --primary: 186 100% 42%;
+  --primary-foreground: 226 47% 7%;
+  --muted: 217 39% 20%;
+  --muted-foreground: 215 20.2% 65.1%;
+  --border: 217 39% 20%;
+  --radius: 0.75rem;
+  color-scheme: dark;
+  font-family: "Inter", sans-serif;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+:root.light {
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-border: 214 32% 91%;
+  --primary: 186 100% 35%;
+  --primary-foreground: 210 40% 98%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  --border: 214 32% 91%;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Outfit", sans-serif;
+  letter-spacing: -0.025em;
+}
+
+button,
+a {
+  transition:
+    color 150ms ease,
+    background-color 150ms ease,
+    border-color 150ms ease,
+    transform 150ms ease;
+}
